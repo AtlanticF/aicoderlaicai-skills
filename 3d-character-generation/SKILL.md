@@ -1,6 +1,6 @@
 ---
 name: 3d-character-generation
-description: Produces a Pixar/"Up"-style Q-version 3D animated character as a transparent-background video asset, ready to drop into an app, website, or product UI. Runs the full pipeline: pick a character concept, generate a 1:1 1K Pixar-style image, animate it into a short idle/looking-around clip, key out the white background to an alpha-channel video, then compress it. Trigger when the user mentions "3D character", "3D 角色", "animated mascot", "吉祥物", "Pixar style character", "transparent background video", "透明背景视频", "alpha channel video", "character asset", or wants to turn a product/object into a cute animated 3D mascot.
+description: Produces a Pixar/Up-style Q-version 3D animated character as a transparent-background video asset, ready to drop into an app, website, or product UI. Runs the full pipeline that pick a character concept, generate a 1:1 1K Pixar-style image, animate it into a short idle/looking-around clip, key out the white background to an alpha-channel video, then compress it. Trigger when the user mentions 3D character, animated mascot, Pixar style character, transparent background video, alpha channel video, character asset, or wants to turn a product/object into a cute animated 3D mascot.
 ---
 
 # 3D Animated Character Generation
