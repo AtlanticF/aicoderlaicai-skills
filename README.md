@@ -26,6 +26,17 @@ Transforms PRDs into engineering-grade executable specifications. It is designed
 
 Path: `prd-executable-spec/`
 
+### `markdown-to-pdf`
+
+Converts a Markdown document into a clean, print-ready PDF. It renders Markdown to a self-contained HTML document (with the print stylesheet inlined) and prints it through a headless Chromium browser engine, reproducing `resumd`'s compact single-column typography.
+
+- Markdown (`.md`) → styled HTML → PDF (A4)
+- GitHub Flavored Markdown parsing via `marked`
+- Cross-platform neutral sans-serif stack, natural page flow
+- Depends on `marked` (run `npm install marked` once) and a Chromium-based browser
+
+Path: `markdown-to-pdf/`
+
 ## Repository Structure
 
 ```text
@@ -34,6 +45,8 @@ Path: `prd-executable-spec/`
 ├── CLAUDE.md
 └── <skill-name>/
     ├── SKILL.md
+    ├── scripts/
+    ├── assets/
     └── references/
 ```
 
